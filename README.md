@@ -53,9 +53,9 @@ Devuelve el nombre, carnet y álbum favorito del estudiante. La respuesta exitos
 
 ## Versiones
 
-### 1.0.1 (en preparación)
+### 1.0.1 (lista para publicación)
 
-Hotfix para reemplazar la propiedad `cancion` por `album` en la respuesta de `GET /api/favorito`.
+Hotfix listo para publicarse, que reemplaza la propiedad `cancion` por `album` en la respuesta de `GET /api/favorito`.
 
 ### 1.0.0 (tag `v1.0.0`)
 
