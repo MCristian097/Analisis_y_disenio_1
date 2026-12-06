@@ -8,7 +8,7 @@
 
 ## Descripción del proyecto
 
-Proyecto de la Hoja de Trabajo 1 para desarrollar una API REST que presenta los datos del estudiante y su canción favorita.
+Proyecto de la Hoja de Trabajo 1 para desarrollar una API REST que presenta los datos del estudiante y su álbum favorito.
 
 ## Tecnologías
 
@@ -41,16 +41,22 @@ El servidor se ejecuta en `http://127.0.0.1:5000`.
 
 ## Endpoint `GET /api/favorito`
 
-Devuelve el nombre, carnet y canción favorita del estudiante. La respuesta exitosa utiliza el código HTTP `200`:
+Devuelve el nombre, carnet y álbum favorito del estudiante. La respuesta exitosa utiliza el código HTTP `200`:
 
 ```json
 {
   "nombre": "Michael Cristian Itzep Ixcayau",
   "carnet": "201610975",
-  "cancion": "Beat It - Michael Jackson"
+  "album": "Thriller - Michael Jackson (1982)"
 }
 ```
 
-## Versión 1.0.0
+## Versiones
 
-Primera versión de la API REST, con el endpoint para consultar la canción favorita del estudiante.
+### 1.0.1 (lista para publicación)
+
+Hotfix listo para publicarse, que reemplaza la propiedad `cancion` por `album` en la respuesta de `GET /api/favorito`.
+
+### 1.0.0 (tag `v1.0.0`)
+
+Versión inicial de la API REST. La respuesta del endpoint incluía la propiedad `cancion` con el valor `Beat It - Michael Jackson`.
